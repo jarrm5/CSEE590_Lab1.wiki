@@ -27,3 +27,8 @@ Each row in the courses JSON object is an associative array containing informati
 I also maintain a list of levels, semesters and careers for the dropdown elements in data.js so that if other parameters are added, the HTML doesn't need to be altered.  Again, the dropdowns are dynamically generated based on the options listed.  
 
 # Pages
+Each page in this application has a script template defining the display structure of each course when the page loads.
+when the application is first run, all courses are initially displayed until a search is performed.
+![](C:\Users\James\Desktop\Jimmy\CSEE5590\Capture1.PNG)
+
+ 
