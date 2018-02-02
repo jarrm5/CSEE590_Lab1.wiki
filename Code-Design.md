@@ -1,5 +1,4 @@
 # Global Code Design Choices
-***
 
 ## UI/Logic Split
 For each page of this application, I use one javascript file responsible for controlling events performed on DOM elements.  Some JQuery is mixed in to condense code when accessing certain elements.  Javascript is used to work with the data, such as selecting the correct courses based on the select option criteria.  Javascript is also responsible for generating dynamic HTML when a page loads (This logic is seperated out in the HTMLmaker class).
@@ -28,4 +27,3 @@ Each row in the courses JSON object is an associative array containing informati
 I also maintain a list of levels, semesters and careers for the dropdown elements in data.js so that if other parameters are added, the HTML doesn't need to be altered.  Again, the dropdowns are dynamically generated based on the options listed.  
 
 # Pages
-***
