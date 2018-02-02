@@ -28,7 +28,8 @@ I also maintain a list of levels, semesters and careers for the dropdown element
 
 # Pages
 Each page in this application has a script template defining the display structure of each course when the page loads.
-when the application is first run, all courses are initially displayed until a search is performed.
-![](C:\Users\James\Desktop\Jimmy\CSEE5590\Capture1.PNG)
+when the application is first run, all courses are initially displayed until a search is performed.  When a search is performed, courses matching the dropdown selections will only be displayed.  Hitting the Reset button will re-display all the courses again.  For each course, there is the option of checking availability.
+
+For a selecting course, more information is presented about the course including ratings and a description.  There is the option of registering for the course if it is not full.  After registration, the new numbers will be reflected and you won't able to register for it unless the page is reloaded.
 
  
